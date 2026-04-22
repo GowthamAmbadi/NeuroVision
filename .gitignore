@@ -1,0 +1,30 @@
+# Virtual environments
+brain_tumor_env/
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML / large artifacts (adjust if you need small files in these folders)
+saved_models/
+processed_data/
+
+# Optional: common local / secrets
+.env
+*.log
+.DS_Store
+Thumbs.db
